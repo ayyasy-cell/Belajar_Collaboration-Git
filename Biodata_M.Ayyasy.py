@@ -1,3 +1,3 @@
 nama = "Muhammad Yahya Ayyasy"
-asal = "Magelang, Jawa Tengah"
+asal = "Kota Magelang"
 status = "Peserta Gamelab Indonesia"
